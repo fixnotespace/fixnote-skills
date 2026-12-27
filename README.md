@@ -2,7 +2,7 @@
 
 **English** · [Русский](README.ru.md)
 
-Three free skills for people who work with more than one AI assistant. Each skill is one Markdown file. Open a file below, click **Download raw file**, then attach it to a chat that accepts files and ask the assistant to use it.
+Three free skills for people who work with more than one AI assistant. [Download a skill and try a sample prompt](https://fixnote.space/skills/?utm_source=github&utm_medium=referral&utm_campaign=skills) or open a file below and click **Download raw file**. Attach it to a chat that accepts Markdown and ask the assistant to use it.
 
 | What you want to do | Get the file | Try saying |
 | --- | --- | --- |
