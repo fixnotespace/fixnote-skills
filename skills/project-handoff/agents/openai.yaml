@@ -1,0 +1,4 @@
+interface:
+  display_name: "Project Handoff"
+  short_description: "Pick up a project in another AI without starting over"
+  default_prompt: "Use $project-handoff to prepare this task for another AI or resume it from my handoff."

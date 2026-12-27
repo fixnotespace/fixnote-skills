@@ -1,0 +1,4 @@
+interface:
+  display_name: "Remember My Rules"
+  short_description: "Turn a correction into a reusable project rule"
+  default_prompt: "Use $remember-my-rules to turn this correction into a rule with an example and a clear scope."

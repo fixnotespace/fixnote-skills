@@ -1,0 +1,4 @@
+interface:
+  display_name: "Compare AI Answers"
+  short_description: "Find what two AI answers disagree on and check it"
+  default_prompt: "Use $compare-ai-answers to compare these replies and check which one fits my situation."
